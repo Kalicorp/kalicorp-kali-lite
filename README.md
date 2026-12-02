@@ -13,6 +13,7 @@
 [![Linux / macOS](https://img.shields.io/badge/Linux%20%7C%20macOS-Parcours%20documentés-425e76?style=flat-square)](#installation)
 [![RTX 4090](https://img.shields.io/badge/RTX%204090-18%2F18%20tests%20GPU-377657?style=flat-square)](docs/BENCHMARKS.md)
 [![Windows](https://img.shields.io/badge/Windows%20WSL2-Pilote%20à%20valider-746247?style=flat-square)](docs/WINDOWS-WSL2.md)
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/balduregates1/badge.svg)](https://hub.xerj.org/contributors/balduregates1)
 
 **[🚀 Installer](#installation)** · **[🧭 Choisir un modèle](#choisir-son-modele)** · **[🖥️ GPU testé](#materiel-teste)** · **[🪟 Windows / WSL2](docs/WINDOWS-WSL2.md)** · **[📚 Documentation](#documentation)**
 
